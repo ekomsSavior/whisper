@@ -37,9 +37,13 @@ sudo apt-get install python3-pip bluetooth bluez libbluetooth-dev
 ```
 
 ```bash
-pip3 install bleak dbus-python --break-system-packages
+pip3 install bleak --break-system-packages
 #if you dont want to run break system packages do a VENV...
 ```
+
+> Note: only `bleak` is required by the Python code. The audio capture feature
+> additionally relies on the system tools `bluez` (bluetoothctl), `pulseaudio`
+> (pactl/parec) and `sox`, installed in Step 2.
 
 ### Step 4:Attach Bluetooth adapter then Configure Bluetooth Stack
 
